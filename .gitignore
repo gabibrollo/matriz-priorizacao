@@ -1,0 +1,7 @@
+.env
+.venv/
+*.html
+*.csv
+__pycache__/
+.streamlit/secrets.toml
+.claude/
